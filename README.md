@@ -1,4 +1,4 @@
-https://github.com/VINAY4720/Financial-Dashboard-Power-BI-/blob/main/Overview%20Image.jpg
+(https://github.com/VINAY4720/Financial-Dashboard-Power-BI-/blob/main/Overview%20Image.jpg).
 # Financial Intelligence Dashboard – Power BI
 
 ## Project Overview
